@@ -37,5 +37,5 @@ Aplicação web desenvolvida para consultar as condições climáticas em tempo 
 
 ## 👩‍💻 Autora
 
-Desenvolvido por **Lorena Martins**  
+Desenvolvido por **Lorelayne Martins**  
 [![GitHub](https://shields.io)](https://github.com)
